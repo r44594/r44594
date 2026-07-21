@@ -31,11 +31,11 @@
 
 ## 💼 **Professional Experience**
 
-### 🏛️ **Software Developer (Practicum) — Ministry of Education** *(2026 – Present)*[cite: 2]
+### 🏛️ **Software Developer — Ministry of Education** *(2026 – Present)*[cite: 2]
 * **Full-Stack Enterprise Development:** פיתוח מערכות שכר וניהול נתונים מתקדמות לשימוש פנימי ארגוני[cite: 2].
 * **AI Integration & Modernization:** ייעול תהליכים והסבת תשתיות קוד ישנות ותקולות למערכות מודרניות באמצעות כלי AI מתקדמים כמו **GitHub Copilot** ו-**Amazon Q**[cite: 2].
 * **Backend Engineering:** פיתוח לוגיקה עסקית ב-.NET Core, המרת פרוצדורות ישנות לקוד C# מודרני, טיפול בסרליזציה וביצוע שאילתות מדויקות מול SQL Server[cite: 2].
-* **Frontend Excellence:** בניית מסקים נקיים ואינטואיטיביים ב-Angular 19 בהתאמה מדויקת לאפיון Figma, כולל מסכי ניהול הודעות ומסכי ניהול ג'ובים ופעילויות עם CRUD מלא[cite: 2].
+* **Frontend Excellence:** בניית מסכים נקיים ואינטואיטיביים ב-Angular 19 בהתאמה מדויקת לאפיון Figma, כולל מסכי ניהול הודעות ומסכי ניהול ג'ובים ופעילויות עם CRUD מלא[cite: 2].
 
 ---
 
@@ -59,7 +59,7 @@
 * **Practical Software Engineering (מה"ט)** | *2024 – 2026*[cite: 2]
   * סיום לימודים **בהצטיינות יתרה** | ממוצע ציונים: **98**[cite: 2]
 * **High School Diploma** | *2020 – 2024*[cite: 2]
-  * בחינות בגרות מלאות בהצטיינות (5 יח"ד מתמטיקה ואנגלית)[cite: 2]
+  * בחינות בגרות מלאות בהצטיינות (**5 יח"ד מתמטיקה ואנגלית**)[cite: 2]
 
 ---
 
