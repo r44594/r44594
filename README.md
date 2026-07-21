@@ -22,10 +22,10 @@
 
 ## 🛠️ **Technological Toolkit**
 
-* **Backend & Architecture:** C#, .NET Core, Node.js, Spring Boot, JAX-RS, Python, Microservices, Event-Driven Architecture, REST APIs[cite: 2]
-* **Frontend & UI/UX:** Angular 19, React, TypeScript, JavaScript (ES6), HTML5, CSS3, Bootstrap, PrimeNG, PrimeReact, Figma[cite: 2]
-* **Databases & Cloud:** SQL Server, MongoDB, PostgreSQL, Distributed Systems[cite: 2]
-* **DevOps & Tools:** Docker, RabbitMQ, Redis, Nginx, GitHub Actions, Azure DevOps, Git, Visual Studio, VS Code, Linux/Unix[cite: 2]
+* **Backend & Architecture:** **C#**, **.NET Core**, **Node.js**, **Spring Boot**, **JAX-RS**, **Python**, **Microservices**, **Event-Driven Architecture**, **REST APIs**[cite: 2]
+* **Frontend & UI/UX:** **Angular 19**, **React**, **TypeScript**, **JavaScript (ES6)**, **HTML5**, **CSS3**, **Bootstrap**, **PrimeNG**, **PrimeReact**, **Figma**[cite: 2]
+* **Databases & Cloud:** **SQL Server**, **MongoDB**, **PostgreSQL**, **Distributed Systems**[cite: 2]
+* **DevOps & Tools:** **Docker**, **RabbitMQ**, **Redis**, **Nginx**, **GitHub Actions**, **Azure DevOps**, **Git**, **Visual Studio**, **VS Code**, **Linux/Unix**[cite: 2]
 
 ---
 
@@ -42,13 +42,13 @@
 ## 🚀 **Key Projects**
 
 ### 🛒 **Microservices & Event-Driven E-Commerce Platform**
-* **Tech Stack:** .NET 8, Docker, RabbitMQ, Redis, MongoDB, SQL Server[cite: 2]
+* **Tech Stack:** **.NET 8**, **Docker**, **RabbitMQ**, **Redis**, **MongoDB**, **SQL Server**[cite: 2]
 * **Architecture:** פירוק מונולית ל-4 שירותים עצמאיים בגישת Database-per-Service עם Polyglot Persistence[cite: 2].
 * **Messaging & Resilience:** ניהול תהליכים מורכבים באמצעות Choreography Saga Pattern עם RabbitMQ ומנגנוני פיצוי (Compensation)[cite: 2].
 * **Performance & DevOps:** שילוב API Gateway/BFF, זיכרון מטמון ב-Redis, איזון עומסים ב-Nginx ופייפליין CI/CD[cite: 2].
 
 ### 🎟️ **Lottery & Donation Management System**
-* **Tech Stack:** C#, Angular 19, SQL Server[cite: 2]
+* **Tech Stack:** **C#**, **Angular 19**, **SQL Server**[cite: 2]
 * **Core Logic:** פיתוח מערכת Full-Stack לניהול תורמים, משתתפים, מתנות, ג'ובים ואזור אישי מאובטח עם אימות נתונים[cite: 2].
 * **Architecture:** מימוש ארכיטקטורת שכבות, הזרקת תלויות (Dependency Injection) ופעולות CRUD מלאות[cite: 2].
 
