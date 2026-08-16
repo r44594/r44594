@@ -14,8 +14,8 @@
 
 ## ⚡ **Executive Summary**
 
-<div dir="rtl" align="right">
-מפתחת Full-Stack והנדסאית תוכנה בהצטיינות יתרה (ממוצע 98), בעלת חשיבה לוגית יסודית, ראייה מערכתית ומוסר עבודה גבוה. מומחית בפיתוח מערכות ווב מודרניות, הובלת תהליכי פיתוח מקצה לקצה, הטמעת כלי AI מתקדמים (כגון GitHub Copilot ו-Amazon Q) לייעול ארגוני, והסבת תשתיות קוד מורכבות לסטנדרטים הגבוהים ביותר של Clean Code ו-SOLID.
+<div align="left">
+Full-Stack Developer and Software Engineer, graduated with highest honors (98 average), with strong analytical thinking, systems-level perspective, and a high work ethic. Experienced in developing modern web systems, leading end-to-end development processes, integrating advanced AI tools (such as GitHub Copilot and Amazon Q) to streamline organizational workflows, and migrating complex legacy codebases to the highest standards of Clean Code and SOLID principles.
 </div>
 
 ---
@@ -35,10 +35,10 @@
 ## 💼 **Professional Experience**
 
 ### 🏛️ **Software Developer — Ministry of Education** *(2026 – Present)*
-* **Full-Stack Enterprise Development:** פיתוח מערכות שכר וניהול נתונים מתקדמות לשימוש פנימי ארגוני.
-* **AI Integration & Modernization:** ייעול תהליכים והסבת תשתיות קוד ישנות ותקולות למערכות מודרניות באמצעות כלי AI מתקדמים כמו **GitHub Copilot** ו-**Amazon Q**.
-* **Backend Engineering:** פיתוח לוגיקה עסקית ב-.NET Core, המרת פרוצדורות ישנות לקוד C# מודרני, טיפול בסרליזציה וביצוע שאילתות מדויקות מול SQL Server.
-* **Frontend Excellence:** בניית מסכים נקיים ואינטואיטיביים ב-Angular 19 בהתאמה מדויקת לאפיון Figma, כולל מסכי ניהול הודעות ומסכי ניהול ג'ובים ופעילויות עם CRUD מלא.
+* **Full-Stack Enterprise Development:** Developing advanced payroll and data management systems for internal organizational use.
+* **AI Integration & Modernization:** Streamlining processes and migrating outdated, fault-prone code infrastructures to modern systems using advanced AI tools such as **GitHub Copilot** and **Amazon Q**.
+* **Backend Engineering:** Developing business logic in .NET Core, converting legacy procedures into modern C# code, handling serialization, and writing precise queries against SQL Server.
+* **Frontend Excellence:** Building clean, intuitive screens in Angular 19, precisely matching Figma specifications, including message management screens and job/activity management screens with full CRUD functionality.
 
 ---
 
@@ -46,27 +46,27 @@
 
 ### 🛒 **Microservices & Event-Driven E-Commerce Platform**
 * **Tech Stack:** **.NET 8**, **Docker**, **RabbitMQ**, **Redis**, **MongoDB**, **SQL Server**
-* **Architecture:** פירוק מונולית ל-4 שירותים עצמאיים בגישת Database-per-Service עם Polyglot Persistence.
-* **Messaging & Resilience:** ניהול תהליכים מורכבים באמצעות Choreography Saga Pattern עם RabbitMQ ומנגנוני פיצוי (Compensation).
-* **Performance & DevOps:** שילוב API Gateway/BFF, זיכרון מטמון ב-Redis, איזון עומסים ב-Nginx ופייפליין CI/CD.
+* **Architecture:** Decomposed a monolith into 4 independent services using a Database-per-Service approach with Polyglot Persistence.
+* **Messaging & Resilience:** Managed complex processes using the Choreography Saga Pattern with RabbitMQ and compensation mechanisms.
+* **Performance & DevOps:** Integrated an API Gateway/BFF, Redis caching, load balancing with Nginx, and a CI/CD pipeline.
 
 ### 🎟️ **Lottery & Donation Management System**
 * **Tech Stack:** **C#**, **Angular 19**, **SQL Server**
-* **Core Logic:** פיתוח מערכת Full-Stack לניהול תורמים, משתתפים, מתנות, ג'ובים ואזור אישי מאובטח עם אימות נתונים.
-* **Architecture:** מימוש ארכיטקטורת שכבות, הזרקת תלויות (Dependency Injection) ופעולות CRUD מלאות.
+* **Core Logic:** Developed a full-stack system for managing donors, participants, gifts, jobs, and a secure personal area with data validation.
+* **Architecture:** Implemented a layered architecture, Dependency Injection, and full CRUD operations.
 
 ---
 
 ## 🎓 **Education & Achievements**
 
-* **Practical Software Engineering (מה"ט)** | *2024 – 2026*
-  * סיום לימודים **בהצטיינות יתרה** | ממוצע ציונים: **98**
+* **Practical Software Engineering (Technician Diploma)** | *2024 – 2026*
+  * Graduated **with highest honors** | GPA: **98**
 * **High School Diploma** | *2020 – 2024*
-  * בחינות בגרות מלאות בהצטיינות (**5 יח"ד מתמטיקה ואנגלית**)
+  * Full matriculation certificate with honors (**5-unit level in Mathematics and English**)
 
 ---
 
 ## 🗣️ **Languages**
 
-* **Hebrew:** שפת אם (Native)
-* **English:** רמה גבוהה (High Proficiency)
+* **Hebrew:** Native
+* **English:** High Proficiency
